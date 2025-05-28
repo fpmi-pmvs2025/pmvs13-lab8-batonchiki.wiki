@@ -3,7 +3,7 @@
 ## Материалы презентации
 
 Презентация проекта доступна по ссылке:
-[Презентация Pharmacy App]()
+[Презентация Pharmacy App](https://docs.google.com/presentation/d/1VjXBlj0tX_5fr-QzQoG9POirCfrss51YTDHTphXGldo/edit?usp=sharing)
 
 ## Ключевые моменты презентации
 
