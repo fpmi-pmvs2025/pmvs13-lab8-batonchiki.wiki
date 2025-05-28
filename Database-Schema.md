@@ -30,13 +30,6 @@ erDiagram
 | imageUrl | TEXT | URL изображения товара |
 | isFavorite | BOOLEAN | Флаг "в избранном" |
 
-## Индексы
-
-```sql
-CREATE INDEX idx_product_category ON products(category);
-CREATE INDEX idx_product_name ON products(name);
-```
-
 ## Примечания по реализации
 
 1. **Room Database**
